@@ -1,6 +1,6 @@
 # FIFA World Cup 2026 Monte Carlo Simulation
 
-A portfolio-ready Python project that simulates the FIFA World Cup 2026 knockout path using Monte Carlo methods.
+A Python project that simulates the FIFA World Cup 2026 knockout path using Monte Carlo methods.
 
 ## Project Overview
 
